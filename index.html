@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Dark To-Do</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2 class="title">Tasks</h2>
+
+      <div class="input-area">
+        <input
+          type="text"
+          placeholder="What needs to be done?"
+          id="input-el"
+          class="task-input"
+        />
+
+        <div class="button-group">
+          <button id="add-el" class="btn btn-add">Add</button>
+          <button id="clear-el" class="btn btn-clear">Clear</button>
+        </div>
+      </div>
+
+      <ul id="todolist-el" class="task-list"></ul>
+    </div>
+
+    <script src="config.js"></script>
+  </body>
+</html>
